@@ -1,4 +1,4 @@
-HappyWan Fix (해피완 보정) — bundled third-party software
+HERA Upscale (해라 업스케일링) — bundled third-party software
 
 This program is a front end that runs the following open-source tools. Each keeps its own license.
 
