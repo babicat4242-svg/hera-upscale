@@ -1,0 +1,23 @@
+HappyWan Fix (해피완 보정) — bundled third-party software
+
+This program is a front end that runs the following open-source tools. Each keeps its own license.
+
+1. FFmpeg 8.1.2 (gyan.dev "full" build) — GNU GPL v3
+   https://ffmpeg.org/   build: https://www.gyan.dev/ffmpeg/builds/
+   Source code: https://github.com/FFmpeg/FFmpeg  (license text: engines/ffmpeg/LICENSE.txt)
+
+2. Real-ESRGAN-ncnn-vulkan and the realesr-animevideov3 model — BSD 3-Clause
+   Copyright (c) 2021, Xintao Wang.  https://github.com/xinntao/Real-ESRGAN
+   The ONNX file in engines/ort is the same model weights converted to another format.
+
+3. rife-ncnn-vulkan and RIFE v4.6 model — MIT License
+   Copyright (c) nihui / hzwer.  https://github.com/nihui/rife-ncnn-vulkan
+
+4. ncnn — BSD 3-Clause.  Copyright (c) Tencent.  https://github.com/Tencent/ncnn
+
+5. ONNX Runtime (DirectML) 1.24.4 — MIT License
+   Copyright (c) Microsoft Corporation.  https://github.com/microsoft/onnxruntime
+
+6. Python, NumPy (BSD), OpenCV (Apache 2.0), Pillow (MIT-CMU)
+
+The software is provided "as is", without warranty of any kind.
